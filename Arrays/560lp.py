@@ -13,7 +13,6 @@ class Solution:
         freq = {0:1}
         for i in prefix:
             prev_prefix = i - k
-            if prev_prefix in freq:
-                count += freq[prev_prefix]
+            count += freq.get(prev_prefix,0)
             freq[i] = freq.get(i,0) + 1
         return count        
