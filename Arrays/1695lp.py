@@ -2,6 +2,8 @@
 #Topic: Array
 #Difficulty : Medium
 #Approach : Variable size window(sliding window)
+#Time: \(O(n)\) — each element enters and leaves the window at most once.
+#Space: \(O(n)\) — the set stores unique elements in the window.
 
 class Solution:
     def maximumUniqueSubarray(self, nums: list[int]) -> int:
